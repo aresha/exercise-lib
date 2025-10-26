@@ -1,0 +1,7 @@
+I want to build a library that defines what is outlined in the pdf file "Toca BLE Communication Packet Definition Rev[16].pdf". The file contains detailed specs outlining BLE communication definitions you can expect from our propriatary ble peripheral machines. The file gives a breakdown for two types of machines, touch trainers and targets that send BLE communications.
+
+I'd like to build out a library that defines the BLE Communication patterns and define all the different types of messages along with expected values you can recieve. I want to use this library to integrate into a react-native application that simulates one of the two types of peripherals, touch trainer or target. The simulated peripherals will use this library to communicate messages back to calling applications to simulate real activity. The library I need built will provide the facility to initialize a communication pattern for a target or touch trainer and provide options on what type of communication packet we can send out.
+
+This is a very detailed document and it defines the patterns for getting general status, crossing pattern information, firmware packets, ball triggering, machine movement, etc. Defining the packet type to send and the pre-build packet in a byte arrray would be ideal for simulating easy messaging from my peripheal application and simplify building out better use case scenarios for sending packet data.
+
+Can you assist me in building out this library so I can integrate it into my test peripheral app that simulates a peripheral?
